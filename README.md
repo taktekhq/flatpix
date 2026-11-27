@@ -1,7 +1,7 @@
 # Flatpix
 
-An open-source image server that reads Cloudinary URLs. Self-host it for free,
-or use the hosted service at <https://flatpix.io>.
+An open-source image server that reads Cloudinary URLs. Self-host it for free.
+A hosted service at <https://flatpix.io> is coming; it is not open yet.
 
 Put your originals in a folder or a bucket. Point your existing Cloudinary URLs
 at Flatpix. Each transformed image is rendered once, stored, and served from
