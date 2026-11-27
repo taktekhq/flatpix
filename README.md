@@ -48,6 +48,18 @@ cache folder as you.
 Check that it is alive: `curl localhost:8080/healthz`. Look at the counters:
 `curl localhost:8080/metrics`.
 
+## Install with an agent
+
+Using Claude Code, Codex, Gemini CLI or Cursor? Paste this line into it:
+
+```
+Read https://raw.githubusercontent.com/taktekhq/flatpix/main/docs/AGENT-INSTALL.md and move my site's images from Cloudinary to Flatpix.
+```
+
+The agent finds your Cloudinary URLs, checks the parameters, tests Flatpix
+locally against your real images, deploys it and switches the domain. It asks
+you before each choice. Guide: [docs/AGENT-INSTALL.md](docs/AGENT-INSTALL.md).
+
 ## URLs
 
 ```
